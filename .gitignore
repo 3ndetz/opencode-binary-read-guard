@@ -1,0 +1,4 @@
+node_modules/
+.opencode/.binguard/
+*.log
+.DS_Store

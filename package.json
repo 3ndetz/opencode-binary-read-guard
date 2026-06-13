@@ -1,0 +1,33 @@
+{
+  "name": "opencode-binary-read-guard",
+  "version": "1.0.0",
+  "description": "opencode plugin that blocks the model from reading raw binary files (images/pdf/zip/…) — prevents context-token waste and OOM/hang crashes from `read` on binaries.",
+  "type": "module",
+  "main": "index.js",
+  "exports": "./index.js",
+  "files": ["index.js", "README.md", "LICENSE"],
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "plugin",
+    "binary",
+    "read",
+    "guard",
+    "tokens",
+    "context",
+    "oom",
+    "crash",
+    "pdf",
+    "image",
+    "llm",
+    "agent"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/3ndetz/opencode-binary-read-guard.git"
+  },
+  "homepage": "https://github.com/3ndetz/opencode-binary-read-guard#readme",
+  "bugs": "https://github.com/3ndetz/opencode-binary-read-guard/issues",
+  "license": "MIT",
+  "author": "3ndetz"
+}
